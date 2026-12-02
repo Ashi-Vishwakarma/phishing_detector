@@ -1,0 +1,24 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Pre-trained / generated ML model binaries (auto-generated on first run or via train_model.py)
+*.joblib
+*.pkl
+
+# Local data / exported reports / private email samples
+*.eml
+*.csv
+report*.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

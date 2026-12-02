@@ -1,0 +1,12 @@
+# One trusted domain per line (subdomains are matched automatically).
+# Used to reduce false positives on known legitimate organizational domains.
+google.com
+microsoft.com
+apple.com
+github.com
+wikipedia.org
+python.org
+mozilla.org
+cloudflare.com
+stackoverflow.com
+linkedin.com

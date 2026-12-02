@@ -1,0 +1,7 @@
+# One domain per line. Subdomains are matched automatically.
+# Replace/extend with feeds such as PhishTank or OpenPhish.
+malicious-example.test
+secure-login-verify.tk
+paypa1-support.xyz
+account-update-center.top
+free-gift-claim.click
